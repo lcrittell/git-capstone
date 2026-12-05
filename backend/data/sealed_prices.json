@@ -2,29 +2,29 @@
     {
         "set": "The Hobbit",
         "product": "The Hobbit - Play Booster Pack",
-        "market_price": 5.17,
+        "market_price": 4.92,
         "tcgplayer_id": 692959,
-        "price_updated_at": "2026-10-12T01:36:48.447Z"
+        "price_updated_at": "2026-12-05T01:32:12.880Z"
     },
     {
         "set": "Secrets of Strixhaven",
         "product": "Secrets of Strixhaven - Play Booster Pack",
-        "market_price": 4.87,
+        "market_price": 5.2,
         "tcgplayer_id": 675554,
-        "price_updated_at": "2026-10-12T01:19:50.252Z"
+        "price_updated_at": "2026-12-05T01:10:28.331Z"
     },
     {
         "set": "Lorwyn Eclipsed",
         "product": "Lorwyn Eclipsed - Play Booster Pack",
-        "market_price": 4.73,
+        "market_price": 4.94,
         "tcgplayer_id": 656311,
-        "price_updated_at": "2026-10-12T00:16:06.452Z"
+        "price_updated_at": "2026-12-05T00:12:03.227Z"
     },
     {
         "set": "FINAL FANTASY",
         "product": "FINAL FANTASY - Play Booster Pack",
-        "market_price": 8.79,
+        "market_price": 10.4432,
         "tcgplayer_id": 618889,
-        "price_updated_at": "2026-10-12T01:04:55.527Z"
+        "price_updated_at": "2026-12-05T00:55:02.041Z"
     }
 ]
